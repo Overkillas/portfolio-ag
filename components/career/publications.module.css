@@ -92,6 +92,11 @@
   position: absolute;
   inset: 0;
 }
+/* Decoração (pilha e fita). A fita vem depois da folha e cobre o ticket todo: sem isto ela
+   engole o clique no "clique aqui para ler a publicação" e no "próxima". */
+.art {
+  pointer-events: none;
+}
 /* A folha gira no eixo da argola (centro do 226:401, (298, 158)); ver FLIP no TSX. */
 .sheet {
   transform-origin: calc(var(--k) * 298) calc(var(--k) * 158);

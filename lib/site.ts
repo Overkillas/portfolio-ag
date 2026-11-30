@@ -44,13 +44,14 @@ export const career: {
   musicChannel: 'https://www.youtube.com/channel/UCGZGlogw4iBZehMIJ6ILZfg',
   /**
    * Ticket "clique aqui para ler a publicação": a ordem é a do "próxima" (e do autoplay).
-   * Depois da última, o ticket rebobina até a primeira.
+   * Depois da última, o ticket rebobina até a primeira. Os PDFs ficam em public/publicacoes/
+   * (as anotações do Figma apontam para arquivos locais de quem desenhou, não para a web).
    */
   publications: [
-    { key: 'ludificacao', url: null, rows: [2, 3] },
-    { key: 'espaleira', url: null, rows: [3, 2] },
-    { key: 'hep2', url: null, rows: [3, 1] },
-    { key: 'cincoPlanos', url: null, rows: [3, 2] },
+    { key: 'ludificacao', url: '/publicacoes/ludificacao-ensino-de-musica.pdf', rows: [2, 3] },
+    { key: 'espaleira', url: '/publicacoes/espaleira-ajustavel-violino.pdf', rows: [3, 2] },
+    { key: 'hep2', url: '/publicacoes/classificacao-hep2-densenet121.pdf', rows: [3, 1] },
+    { key: 'cincoPlanos', url: '/publicacoes/cinco-planos-ensino-ux-ui.pdf', rows: [3, 2] },
   ],
   /** "sobre este site": nome, avatar (public/images/carreira/devs/<slug>.webp) e LinkedIn. */
   devs: [
